@@ -1,0 +1,58 @@
+plans:
+  free:
+    name: "Free Plan"
+    description: "Basic email management features"
+    allowed_tiers: ["free"]
+    features:
+      - "One-by-one email processing"
+      - "Manual review and confirmation"
+      - "Basic actions (archive, delete, label, reply)"
+      - "Up to 10 emails per batch"
+    capabilities:
+      personalization: false
+      advanced_automation: false
+      team_features: false
+  
+  pro:
+    name: "Pro Plan"
+    description: "Advanced features with batch processing and automation"
+    allowed_tiers: ["free", "paid"]
+    features:
+      - "Everything in Free Plan"
+      - "Batch processing and bulk operations"
+      - "Smart rules and pattern matching"
+      - "Multi-sender filters"
+      - "Advanced automation"
+      - "Unlimited batch size"
+      - "Personalized response templates"
+      - "Communication style learning"
+      - "Custom automation rules"
+    capabilities:
+      personalization: true
+      advanced_automation: true
+      team_features: false
+  
+  enterprise:
+    name: "Enterprise Plan"
+    description: "Full-featured solution with team collaboration and enterprise-grade controls"
+    allowed_tiers: ["free", "paid", "enterprise"]
+    features:
+      - "Everything in Pro Plan"
+      - "Team collaboration and shared rules"
+      - "Multi-user management"
+      - "Advanced security and compliance"
+      - "Custom integrations and webhooks"
+      - "Priority support and SLA"
+      - "Audit logs and reporting"
+      - "Single Sign-On (SSO)"
+      - "Advanced personalization and AI training"
+      - "Custom branding"
+      - "Dedicated account manager"
+    capabilities:
+      personalization: true
+      advanced_automation: true
+      team_features: true
+      sso: true
+      audit_logs: true
+      priority_support: true
+      custom_integrations: true
